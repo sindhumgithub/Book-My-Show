@@ -17,8 +17,6 @@ Book My show is a web application. The project focuses on Orchestration platform
 
 ## 🚀 How to Use This Project
 
-### 🐳 Docker Setup
-
 ⚙️ Jenkins Pipeline
 ```
 Clean Workspace
